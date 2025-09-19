@@ -1,0 +1,30 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+80
+'Programa para saber si un año es un año bisiesto, a continuación agrega el año'
+5
+1
+3
+año
+7
+0
+1
+59
+(año mod 4 = 0) and (año mod 100 != 0) or (año mod 400 = 0)
+4
+1
+30
+'El año ', año, ' no bisiesto'
+13
+4
+1
+30
+'El año ', año, ' es bisiesto'
+13
+1
